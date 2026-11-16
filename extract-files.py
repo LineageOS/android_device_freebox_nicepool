@@ -60,6 +60,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     'vendor/lib/libsecmem.so': blob_fixup()
         .add_needed('libsecmem_shim.so'),
+    'vendor/priv-app/droidlogic-res/droidlogic-res.apk': blob_fixup()
+        .apktool_patch('blob-patches/droidlogic-res.patch'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
