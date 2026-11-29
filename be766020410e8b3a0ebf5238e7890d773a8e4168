@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61e251eb_904a4930",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-11-29T16:49:14Z",
+      "side": 1,
+      "message": "SampleDvbTuner - will need later renaming or total refactoring",
+      "revId": "be766020410e8b3a0ebf5238e7890d773a8e4168",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
