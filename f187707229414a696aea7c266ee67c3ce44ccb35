@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "affd5e6f_623b837a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-11-29T16:49:39Z",
+      "side": 1,
+      "message": "ueventd and selinux COULD go to common amlogic repos rather",
+      "revId": "f187707229414a696aea7c266ee67c3ce44ccb35",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
