@@ -43,6 +43,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.1-service
 
+## Live TV
+PRODUCT_PACKAGES += \
+    LiveTv \
+    DvbTuner
+
 ## Netflix
 PRODUCT_PACKAGES += \
     NetflixConfig \
