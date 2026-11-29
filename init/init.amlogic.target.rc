@@ -7,3 +7,14 @@ on fs
     wait /dev/block/platform/ffe07000.emmc/by-name/factory
     mkdir /mnt/vendor/factory 0770 system system
     mount vfat /dev/block/platform/ffe07000.emmc/by-name/factory /mnt/vendor/factory noatime nodiratime nosuid nodev noexec dmask=0022
+
+    # DVB-T demux and frontends (CXD2856 on SMB.233.05, AVL6762 on SMB.233.07)
+    insmod /vendor/lib/modules/aml_hardware_dmx.ko
+    insmod /vendor/lib/modules/aml_fe_cxd2856.ko
+    insmod /vendor/lib/modules/aml_fe_avl6762.ko
+
+on boot
+    # Route serial TS0 -> demux0 -> asyncfifo0 for Linux DVB DVR streaming
+    write /sys/class/stb/demux0_source ts0
+    write /sys/class/stb/asyncfifo0_source dmx0
+    write /sys/class/stb/asyncfifo0_flush_size 4096

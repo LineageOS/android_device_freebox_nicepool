@@ -37,3 +37,10 @@ prebuilt_etc {
     sub_dir: "init",
     recovery: true,
 }
+
+prebuilt_etc {
+    name: "ueventd.nicepool.rc",
+    filename: "ueventd.rc",
+    src: "ueventd.nicepool.rc",
+    device_specific: true,
+}
