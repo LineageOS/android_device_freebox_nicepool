@@ -16,6 +16,23 @@
       "message": "ueventd and selinux COULD go to common amlogic repos rather",
       "revId": "f187707229414a696aea7c266ee67c3ce44ccb35",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "937b62f3_79e54238",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-29T23:44:03Z",
+      "side": 1,
+      "message": "Don\u0027t you have a vendor/etc/init/dvb.rc? Aren\u0027t the majority of the init rules there?\n\nThe sepolicy part is clearly common, just grep through jarvis dump and you\u0027ll see it there.",
+      "revId": "f187707229414a696aea7c266ee67c3ce44ccb35",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
