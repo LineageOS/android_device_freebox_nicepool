@@ -32,7 +32,8 @@ PRODUCT_PACKAGES += \
     init.amlogic.target.rc \
     init.amlogic.wifi_buildin.rc \
     init.nicepool.usb.rc \
-    init.recovery.nicepool.rc
+    init.recovery.nicepool.rc \
+    ueventd.nicepool.rc
 
 ## Keylayout (IR)
 PRODUCT_COPY_FILES += \
