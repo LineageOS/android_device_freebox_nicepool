@@ -33,6 +33,24 @@
       "message": "Don\u0027t you have a vendor/etc/init/dvb.rc? Aren\u0027t the majority of the init rules there?\n\nThe sepolicy part is clearly common, just grep through jarvis dump and you\u0027ll see it there.",
       "revId": "f187707229414a696aea7c266ee67c3ce44ccb35",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8eea0504_6594edc2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-12-03T20:41:56Z",
+      "side": 1,
+      "message": "No, vendor doesn\u0027t have a dvb.rc. And jarvis one is totally different.",
+      "parentUuid": "937b62f3_79e54238",
+      "revId": "f187707229414a696aea7c266ee67c3ce44ccb35",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
