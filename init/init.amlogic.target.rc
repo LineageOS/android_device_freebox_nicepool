@@ -3,6 +3,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+on init
+    # Bypass the composer's deinterlacer (see on boot): HWC reads this when it starts.
+    setprop vendor.hwc.di_channel_number 0
+
 on fs
     wait /dev/block/platform/ffe07000.emmc/by-name/factory
     mkdir /mnt/vendor/factory 0770 system system
@@ -19,6 +23,11 @@ on fs
     insmod /vendor/lib/modules/aml_fe_avl6762.ko
 
 on boot
+    # The composer's deinterlacer (di_process) leaks buffers on every channel change: after
+    # about a dozen, video drops to ~1 fps and then freezes until reboot. The decoder
+    # deinterlaces by itself, so turn di_process off (g12-common turns it on).
+    write /sys/class/di_process/di_proc_enable 0
+
     # Route serial TS0 -> demux0 -> asyncfifo0 for Linux DVB DVR streaming
     write /sys/class/stb/demux0_source ts0
     write /sys/class/stb/asyncfifo0_source dmx0
