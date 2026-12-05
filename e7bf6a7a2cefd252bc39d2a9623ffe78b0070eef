@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4897b584_d68dae8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-05T18:35:43Z",
+      "side": 1,
+      "message": "Can you use jaws\u0027 change-Id instead? https://review.lineageos.org/c/LineageOS/android_device_xiaomi_jaws/+/512694",
+      "revId": "e7bf6a7a2cefd252bc39d2a9623ffe78b0070eef",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
