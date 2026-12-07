@@ -26,6 +26,8 @@ system/etc/permissions/droidlogic-hiddenapi-package-whitelist.xml
 system/lib/libSubtitleClient.so:system_ext/lib/libSubtitleClient.so
 system/lib/libsubtitlebinder.so:system_ext/lib/libsubtitlebinder.so
 system/lib/libvendorfont.so:system_ext/lib/libvendorfont.so
+vendor/bin/hw/subtitleserver
+vendor/etc/init/subtitleserver.rc
 vendor/etc/permissions/droidlogic.software.core.xml
 vendor/etc/permissions/droidlogic.software.netflix.xml
 vendor/etc/permissions/droidlogic.tv.software.core.xml
