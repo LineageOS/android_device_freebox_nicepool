@@ -17,7 +17,7 @@ vendor/lib/libamavutils.so
 vendor/lib/liboemcrypto.so:vendor/lib/liboemcrypto_vendor.so;FIX_SONAME
 vendor/lib/libsecmem.so
 
-## Droidlogic - Device Specific
+## Droidlogic
 product/etc/permissions/droidlogic.dtvkit.software.core.xml:system_ext/etc/permissions/droidlogic.dtvkit.software.core.xml
 product/framework/droidlogic-dtvkit.jar:system_ext/framework/droidlogic-dtvkit.jar
 product/lib/libamavutils.so:system_ext/lib/libamavutils.so;MODULE_SUFFIX=_system_ext
@@ -29,7 +29,6 @@ system/lib/libvendorfont.so:system_ext/lib/libvendorfont.so
 vendor/bin/hw/subtitleserver
 vendor/etc/init/subtitleserver.rc
 vendor/etc/permissions/droidlogic.software.core.xml
-vendor/etc/permissions/droidlogic.software.netflix.xml
 vendor/etc/permissions/droidlogic.tv.software.core.xml
 vendor/etc/permissions/privapp-permissions-amlogic.xml
 vendor/etc/vintf/manifest/vendor.amlogic.hardware.subtitleserver@1.0.xml
