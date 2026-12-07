@@ -6,11 +6,11 @@ vendor/etc/audio_policy_configuration_dolby_ms12.xml
 vendor/etc/framerate.cfg
 
 ## Bluetooth Firmware
-vendor/etc/bluetooth/bcm43569a2.hcd
 vendor/etc/bluetooth/BCM4359C0.hcd
 vendor/etc/bluetooth/BCM4359_AP6398SA.hcd
 vendor/etc/bluetooth/BCM4359_AP6398SA3.hcd
 vendor/etc/bluetooth/BCM4362_AP6398SR32.hcd
+vendor/etc/bluetooth/bcm43569a2.hcd
 
 ## DRM
 vendor/lib/libamavutils.so
@@ -54,11 +54,11 @@ vendor/lib/mediadrm/libnetflixplugin.so
 
 ## ODM
 odm/etc/firmware/firmware.le
-odm/etc/tvconfig/chmod_files.sh
 odm/etc/tvconfig/dtvkit/config.xml
 odm/etc/tvconfig/dtvkit/satellite.json
 odm/etc/tvconfig/pq/pq.db
 odm/etc/tvconfig/pq/pq_default.ini
+odm/etc/tvconfig/chmod_files.sh
 odm/etc/tvconfig/tv_default.cfg
 odm/etc/tvconfig/tv_default.xml
 odm/etc/tvconfig/tv_rrt_define.xml
