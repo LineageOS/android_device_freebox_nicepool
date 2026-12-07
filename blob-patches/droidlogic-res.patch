@@ -1,3 +1,162 @@
+diff --git a/smali/com/droidlogic/BtLedService.smali b/smali/com/droidlogic/BtLedService.smali
+index f1da69e..26f2c27 100644
+--- a/smali/com/droidlogic/BtLedService.smali
++++ b/smali/com/droidlogic/BtLedService.smali
+@@ -326,7 +326,7 @@
+ 
+     iget-object v1, p0, Lcom/droidlogic/BtLedService;->mBtReceiver:Lcom/droidlogic/BtLedService$BtStateBroadcastReceiver;
+ 
+-    invoke-virtual {v0, v1, p1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    invoke-static {v0, v1, p1}, Lcom/droidlogic/PlatformAPI;->registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+ 
+     .line 169
+     return-void
+diff --git a/smali/com/droidlogic/DialogBluetoothService.smali b/smali/com/droidlogic/DialogBluetoothService.smali
+index 88d0290..ec1698e 100644
+--- a/smali/com/droidlogic/DialogBluetoothService.smali
++++ b/smali/com/droidlogic/DialogBluetoothService.smali
+@@ -1470,7 +1470,7 @@
+     .line 326
+     iget-object v1, p0, Lcom/droidlogic/DialogBluetoothService;->receiver:Landroid/content/BroadcastReceiver;
+ 
+-    invoke-virtual {p0, v1, v0}, Lcom/droidlogic/DialogBluetoothService;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    invoke-static {p0, v1, v0}, Lcom/droidlogic/PlatformAPI;->registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+ 
+     .line 329
+     iget-object v0, p0, Lcom/droidlogic/DialogBluetoothService;->mHandler:Landroid/os/Handler;
+diff --git a/smali/com/droidlogic/EsmService.smali b/smali/com/droidlogic/EsmService.smali
+index 25535a7..ce88e97 100644
+--- a/smali/com/droidlogic/EsmService.smali
++++ b/smali/com/droidlogic/EsmService.smali
+@@ -509,7 +509,7 @@
+     .line 67
+     iget-object v1, p0, Lcom/droidlogic/EsmService;->mScreenReceiver:Landroid/content/BroadcastReceiver;
+ 
+-    invoke-virtual {p0, v1, v0}, Lcom/droidlogic/EsmService;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    invoke-static {p0, v1, v0}, Lcom/droidlogic/PlatformAPI;->registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+ 
+     .line 68
+     iput-boolean v2, p0, Lcom/droidlogic/EsmService;->register:Z
+diff --git a/smali/com/droidlogic/NetflixService.smali b/smali/com/droidlogic/NetflixService.smali
+index 17a9b14..c371080 100644
+--- a/smali/com/droidlogic/NetflixService.smali
++++ b/smali/com/droidlogic/NetflixService.smali
+@@ -1239,7 +1239,7 @@
+     .line 183
+     iget-object v1, p0, Lcom/droidlogic/NetflixService;->mHPReceiver:Landroid/content/BroadcastReceiver;
+ 
+-    invoke-virtual {p0, v1, v0}, Lcom/droidlogic/NetflixService;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    invoke-static {p0, v1, v0}, Lcom/droidlogic/PlatformAPI;->registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+ 
+     .line 185
+     new-instance v0, Lcom/droidlogic/NetflixService$SettingsObserver;
+diff --git a/smali/com/droidlogic/NetworkSwitchService.smali b/smali/com/droidlogic/NetworkSwitchService.smali
+index 73a2b2b..5519a3d 100644
+--- a/smali/com/droidlogic/NetworkSwitchService.smali
++++ b/smali/com/droidlogic/NetworkSwitchService.smali
+@@ -82,7 +82,7 @@
+     .line 56
+     iget-object v1, p0, Lcom/droidlogic/NetworkSwitchService;->mReceiver:Landroid/content/BroadcastReceiver;
+ 
+-    invoke-virtual {p0, v1, v0}, Lcom/droidlogic/NetworkSwitchService;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    invoke-static {p0, v1, v0}, Lcom/droidlogic/PlatformAPI;->registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+ 
+     .line 57
+     return-void
+diff --git a/smali/com/droidlogic/NtpService.smali b/smali/com/droidlogic/NtpService.smali
+index 43d288e..0de848a 100644
+--- a/smali/com/droidlogic/NtpService.smali
++++ b/smali/com/droidlogic/NtpService.smali
+@@ -388,7 +388,7 @@
+     .line 74
+     iget-object v1, p0, Lcom/droidlogic/NtpService;->mConnectivityReceiver:Landroid/content/BroadcastReceiver;
+ 
+-    invoke-virtual {p0, v1, v0}, Lcom/droidlogic/NtpService;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    invoke-static {p0, v1, v0}, Lcom/droidlogic/PlatformAPI;->registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+ 
+     .line 75
+     const/4 v0, 0x1
+diff --git a/smali/com/droidlogic/PlatformAPI.smali b/smali/com/droidlogic/PlatformAPI.smali
+index ddaaba4..8a05881 100644
+--- a/smali/com/droidlogic/PlatformAPI.smali
++++ b/smali/com/droidlogic/PlatformAPI.smali
+@@ -46,7 +46,7 @@
+ 
+     const-string v1, "registerReceiverAsUser"
+ 
+-    const/4 v3, 0x5
++    const/4 v3, 0x6
+ 
+     new-array v3, v3, [Ljava/lang/Class;
+ 
+@@ -74,6 +74,12 @@
+ 
+     aput-object v4, v3, v2
+ 
++    const/4 v2, 0x5
++
++    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
++
++    aput-object v4, v3, v2
++
+     invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+ 
+     move-result-object v0
+@@ -116,7 +122,7 @@
+     :try_start_0
+     sget-object v0, Lcom/droidlogic/PlatformAPI;->sMethod_registerReceiverAsUser:Ljava/lang/reflect/Method;
+ 
+-    const/4 v1, 0x5
++    const/4 v1, 0x6
+ 
+     new-array v1, v1, [Ljava/lang/Object;
+ 
+@@ -140,6 +146,16 @@
+ 
+     aput-object p5, v1, p1
+ 
++    const/4 p1, 0x2
++
++    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
++
++    move-result-object p1
++
++    const/4 p2, 0x5
++
++    aput-object p1, v1, p2
++
+     invoke-virtual {v0, p0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+     :try_end_0
+     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
+@@ -226,3 +242,15 @@
+ 
+     throw p1
+ .end method
++
++.method public static registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    .locals 1
++
++    const/4 v0, 0x2
++
++    invoke-virtual {p0, p1, p2, v0}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
++
++    move-result-object v0
++
++    return-object v0
++.end method
+diff --git a/smali/com/droidlogic/WifiSuspendService.smali b/smali/com/droidlogic/WifiSuspendService.smali
+index 6833055..94981b6 100644
+--- a/smali/com/droidlogic/WifiSuspendService.smali
++++ b/smali/com/droidlogic/WifiSuspendService.smali
+@@ -88,7 +88,7 @@
+     .line 68
+     iget-object v1, p0, Lcom/droidlogic/WifiSuspendService;->mReceiver:Landroid/content/BroadcastReceiver;
+ 
+-    invoke-virtual {p0, v1, v0}, Lcom/droidlogic/WifiSuspendService;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
++    invoke-static {p0, v1, v0}, Lcom/droidlogic/PlatformAPI;->registerReceiverExported(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+ 
+     .line 69
+     return-void
 diff --git a/smali/vendor/amlogic/hardware/systemcontrol/V1_0/ISystemControl$Proxy.smali b/smali/vendor/amlogic/hardware/systemcontrol/V1_0/ISystemControl$Proxy.smali
 index c4dfd11..94a7b00 100644
 --- a/smali/vendor/amlogic/hardware/systemcontrol/V1_0/ISystemControl$Proxy.smali
