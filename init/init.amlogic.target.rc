@@ -7,8 +7,3 @@ on fs
     wait /dev/block/platform/ffe07000.emmc/by-name/factory
     mkdir /mnt/vendor/factory 0770 system system
     mount vfat /dev/block/platform/ffe07000.emmc/by-name/factory /mnt/vendor/factory noatime nodiratime nosuid nodev noexec dmask=0022
-
-    # Audio HAL and codec2 load the Dolby and DTS decoders from fixed /odm/lib paths, where
-    # g12-common installs stubs: mount the real decoders over them.
-    mount none /odm/lib/nicepool/libHwAudio_dcvdec.so /odm/lib/libHwAudio_dcvdec.so bind
-    mount none /odm/lib/nicepool/libHwAudio_dtshd.so /odm/lib/libHwAudio_dtshd.so bind
