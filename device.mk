@@ -42,6 +42,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.1-service
 
+## Lights
+PRODUCT_PACKAGES += \
+    android.hardware.light-service.lineage \
+    NicepoolAssistantLight
+
 ## Live TV
 PRODUCT_PACKAGES += \
     LiveTv \

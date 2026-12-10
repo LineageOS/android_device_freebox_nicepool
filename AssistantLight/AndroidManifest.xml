@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.lineageos.nicepool.assistantlight">
+
+    <uses-permission android:name="android.permission.CONTROL_DEVICE_LIGHTS" />
+    <uses-permission android:name="android.permission.WATCH_APPOPS" />
+
+    <application
+        android:name=".AssistantLightApp"
+        android:allowBackup="false"
+        android:directBootAware="true"
+        android:label="Assistant light"
+        android:persistent="true" />
+</manifest>
