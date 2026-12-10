@@ -22,6 +22,10 @@ on fs
     insmod /vendor/lib/modules/aml_fe_cxd2856.ko
     insmod /vendor/lib/modules/aml_fe_avl6762.ko
 
+    # Load the PWM LED driver synchronously before early-boot so the light HAL's
+    # own early-boot chown and startup always see /sys/class/leds/white:status.
+    insmod /vendor/lib/modules/leds-pwm.ko
+
 on boot
     # The composer's deinterlacer (di_process) leaks buffers on every channel change: after
     # about a dozen, video drops to ~1 fps and then freezes until reboot. The decoder
