@@ -43,6 +43,11 @@ vendor/lib/libvendorfont.so;MODULE_SUFFIX=_vendor
 vendor/lib/vendor.amlogic.hardware.subtitleserver@1.0.so;MODULE_SUFFIX=_vendor
 vendor/priv-app/droidlogic-res/droidlogic-res.apk
 
+## Gatekeeper
+vendor/bin/hw/android.hardware.gatekeeper-service.amlogic
+vendor/etc/init/android.hardware.gatekeeper-service.amlogic.rc
+vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.amlogic.xml
+
 ## Graphics - from Dynalink/sti6130d350/sti6130d350:14/UKG3.240613.001/20250327:user/release-keys
 vendor/lib/egl/libGLES_mali.so;SYMLINK=vendor/lib/hw/vulkan.amlogic.so|fd2238ba21c152649660e70435fb0873f9f61a19|3de821220cbdb225bea4f0c6cef8bf4941af74d6
 
