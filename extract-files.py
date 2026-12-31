@@ -39,7 +39,7 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_system_ext_suffix,
     (
         'vendor.amlogic.hardware.subtitleserver@1.0',
-        'libsubtitlemanager_jni'
+        'libsubtitlemanager_jni',
         'libvendorfont',
     ): lib_fixup_vendor_suffix,
 }
