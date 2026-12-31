@@ -32,6 +32,9 @@ PRODUCT_PACKAGES += \
     liboemcrypto_shim \
     libsecmem_shim
 
+## Gatekeeper
+TARGET_SHIPS_GATEKEEPER_TA := false
+
 ## Init
 PRODUCT_PACKAGES += \
     init.amlogic.target.rc \
