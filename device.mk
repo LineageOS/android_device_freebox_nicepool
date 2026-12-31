@@ -22,6 +22,11 @@ PRODUCT_VENDOR_PROPERTIES += \
     bluetooth.profile.pbap.client.enabled=false
 endif
 
+## Codecs
+PRODUCT_COPY_FILES += \
+    device/amlogic/g12-common/configs/media/media_codecs_amlogic_audio_ddp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_amlogic_audio_ddp.xml \
+    device/amlogic/g12-common/configs/media/media_codecs_amlogic_audio_dtshd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_amlogic_audio_dtshd.xml
+
 ## DRM
 PRODUCT_PACKAGES += \
     liboemcrypto_shim \
